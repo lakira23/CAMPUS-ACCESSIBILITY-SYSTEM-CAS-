@@ -1,9 +1,19 @@
 
 =============================================================================== 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Campus+Accessibility+System+(CAS);Step-Free+Campus+Navigation;Real-Time+Facility+%26+Lift+Status;Built+for+Inclusive+Mobility" alt="Typing SVG" />
-  </a>
+
+```text
+  ______   ______   ______  
+ /      \ /      \ /      \ 
+|  $$$$$$\vert{}$$$$$$\vert{}$$$$$$\
+| $$\$\vert{}$$__| $\vert{}$$___\$$
+| $$\vert{}$$    $$\$$    \ 
+| $$__\vert{}$$$$$$$$_\$$$$$$\
+| $$__/  \vert{}$$  | $\vert{}  \__\vert{}$$\$$    $\vert{}$$\vert{}$$\$$    $$\$$$$$$\$$   \$$\$$$$$$ 
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Campus+Accessibility+System;Step-Free+Routing+%26+Live+Campus+Maps" alt="CAS Subtitle" />
+
 </div>
 =============================================================================== 
 CAMPUS ACCESSIBILITY SYSTEM (CAS) | GROUP B26 - START-UP 1 ===============================================================================
