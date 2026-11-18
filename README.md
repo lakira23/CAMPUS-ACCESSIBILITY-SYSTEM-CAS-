@@ -1,16 +1,8 @@
 
 =============================================================================== 
 <div align="center">
-
-```text
-  ______   ______   ______  
- /      \ /      \ /      \ 
-|  $$$$$$\vert{}$$$$$$\vert{}$$$$$$\
-| $$\$\vert{}$$__| $\vert{}$$___\$$
-| $$\vert{}$$    $$\$$    \ 
-| $$__\vert{}$$$$$$$$_\$$$$$$\
-| $$__/  \vert{}$$  | $\vert{}  \__\vert{}$$\$$    $\vert{}$$\vert{}$$\$$    $$\$$$$$$\$$   \$$\$$$$$$ 
-```
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0284c7&height=200&section=header&text=Campus%20Accessibility%20System&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=(CAS)%20%E2%80%A2%20Smart%20Inclusive%20Campus%20Navigation&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Campus+Accessibility+System;Step-Free+Routing+%26+Live+Campus+Maps" alt="CAS Subtitle" />
 
