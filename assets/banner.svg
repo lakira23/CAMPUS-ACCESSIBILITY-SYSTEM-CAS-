@@ -1,0 +1,80 @@
+<svg width="850" height="175" viewBox="0 0 850 175" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Line 1 Gradient: Dark Blue -> Royal Blue -> Sky Blue -->
+    <linearGradient id="multiBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <!-- Line 2 Gradient: Medium Blue -> Cyan Blue -->
+    <linearGradient id="subBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#7DD3FC" />
+    </linearGradient>
+
+    <!-- Line 3 Gradient: Deep Navy -> Bright Azure -->
+    <linearGradient id="groupBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+
+    <style>
+      .title-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 800;
+        font-size: 36px;
+        fill: url(#multiBlue);
+        letter-spacing: 1px;
+      }
+      .sub-text {
+        font-family: "Fira Code", "JetBrains Mono", monospace;
+        font-weight: 600;
+        font-size: 18px;
+        fill: url(#subBlue);
+        letter-spacing: 1.5px;
+      }
+      .group-text {
+        font-family: "Fira Code", "JetBrains Mono", monospace;
+        font-weight: 700;
+        font-size: 16px;
+        fill: url(#groupBlue);
+        letter-spacing: 2px;
+      }
+      @keyframes scrollLeft {
+        0% { transform: translateX(850px); }
+        100% { transform: translateX(-850px); }
+      }
+      @keyframes scrollRight {
+        0% { transform: translateX(-850px); }
+        100% { transform: translateX(850px); }
+      }
+      .line-1 {
+        animation: scrollLeft 14s linear infinite;
+      }
+      .line-2 {
+        animation: scrollRight 16s linear infinite;
+      }
+      .line-3 {
+        animation: scrollLeft 13s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Line 1: Main Title -->
+  <g class="line-1">
+    <text x="0" y="52" class="title-text">CAMPUS ACCESSIBILITY SYSTEM (CAS)</text>
+  </g>
+
+  <!-- Line 2: Features -->
+  <g class="line-2">
+    <text x="0" y="96" class="sub-text">• STEP-FREE ROUTING • LIVE LIFT STATUS • INCLUSIVE CAMPUS NAVIGATION •</text>
+  </g>
+
+  <!-- Line 3: Group & Team Name -->
+  <g class="line-3">
+    <text x="0" y="138" class="group-text">DEVELOPED BY GROUP 26  //  STARTUP ONE</text>
+  </g>
+</svg>
