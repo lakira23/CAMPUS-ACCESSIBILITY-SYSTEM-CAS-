@@ -1,11 +1,11 @@
 
 =============================================================================== 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0284c7&height=200&section=header&text=Campus%20Accessibility%20System&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=(CAS)%20%E2%80%A2%20Smart%20Inclusive%20Campus%20Navigation&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
-</div>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Campus+Accessibility+System;Step-Free+Routing+%26+Live+Campus+Maps" alt="CAS Subtitle" />
-
+  <!-- Line 1: Main Title in Bold Red -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=34&duration=2500&pause=4000&color=EF4444&center=true&vCenter=true&width=750&height=50&lines=Campus+Accessibility+System+(CAS)" alt="Campus Accessibility System (CAS)" />
+  <br />
+  <!-- Line 2: Subtitle Scrolling/Typing Below in Soft Coral Red -->
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2200&pause=1200&color=F87171&center=true&vCenter=true&width=750&height=35&lines=Step-Free+Campus+Navigation;Real-Time+Lift+%26+Ramp+Status;Inclusive+Mobility+for+Everyone" alt="CAS Features" />
 </div>
 =============================================================================== 
 CAMPUS ACCESSIBILITY SYSTEM (CAS) | GROUP B26 - START-UP 1 ===============================================================================
