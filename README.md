@@ -2,7 +2,6 @@
 
 This is a template of the README markdown (extension .md)  file. For tips on how to edit the markdown click [here](https://guides.github.com/features/mastering-markdown/)!
 
-
 Use this template to inform your clients about:
 
 1. What is this web application?
@@ -12,13 +11,7 @@ Use this template to inform your clients about:
 
 ---
 
-## Group number : 
-
----
-
----
-
-## Start-up : (Start-up 1/Start-up 2) 
+## Group number : B26 Start up 1
 
 ---
 
@@ -26,15 +19,19 @@ Use this template to inform your clients about:
 
 Name | Student ID | Feature Contribution |
 -----|------------|--------------|
+Lakira Weerasinghe | "2511431" | Scrum Master (Sprint 1) & Lead Developer for Student Information and Access Guidance Page |
+-----|------------|--------------|
+Verduis Bakhtiyar | "2456727" | Product Owner (Sprint 1) & Lead Developer for Staff Update Dashboard |
 
 
 ---
 
 ## Project Idea:
 
-### UN Sustainable Development Goal number: 
+### UN Sustainable Development Goal number: Goal 9 — Industry, Innovation, and Infrastructure
 
-### Problem Statement: 
+### Problem Statement: "People with mobility impairments can face major disruption when lifts are
+unexpectedly unavailable and alternative accessible routes are unclear"
 
 ### Motivation:
 
