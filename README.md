@@ -1,14 +1,6 @@
-
-=============================================================================== 
 <div align="center">
-  <!-- Line 1: Main Title in Bold Red -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=34&duration=2500&pause=4000&color=EF4444&center=true&vCenter=true&width=750&height=50&lines=Campus+Accessibility+System+(CAS)" alt="Campus Accessibility System (CAS)" />
-  <br />
-  <!-- Line 2: Subtitle Scrolling/Typing Below in Soft Coral Red -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2200&pause=1200&color=F87171&center=true&vCenter=true&width=750&height=35&lines=Step-Free+Campus+Navigation;Real-Time+Lift+%26+Ramp+Status;Inclusive+Mobility+for+Everyone" alt="CAS Features" />
+  <img src="./assets/banner.svg" alt="Campus Accessibility System (CAS) - Group 26 Startup One" width="100%" />
 </div>
-=============================================================================== 
-CAMPUS ACCESSIBILITY SYSTEM (CAS) | GROUP B26 - START-UP 1 ===============================================================================
 
 # CS2701: Group Project 2026/27
 
