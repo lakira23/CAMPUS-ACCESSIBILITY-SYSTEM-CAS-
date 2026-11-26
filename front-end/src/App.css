@@ -41,6 +41,6 @@
 } 
 
 .nav-link.active { 
-  border-bottom: 2px solid #d8d508; 
+  border-bottom: 3px solid #d8d508; 
   font-weight: 600; 
 }
