@@ -1,5 +1,5 @@
 .header-nav { 
-  background-color: #003366; /* Dark navy blue brand color */ 
+  background-color: #003366; 
   color: #ffffff; 
   padding: 16px 24px; 
   display: flex; 
@@ -8,10 +8,19 @@
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
 } 
 
-.header-brand h1 { 
+.header-brand { 
+  display: flex; 
+  flex-direction: column; 
+  align-items: flex-start; 
+  gap: 3px; 
+}
+  
+  
+  .header-brand h1 { 
   font-size: 1.25rem; 
   margin: 0; 
   font-weight: 600; 
+  color: #ffffff;
 } 
 
 .header-pilot { 
@@ -32,6 +41,6 @@
 } 
 
 .nav-link.active { 
-  border-bottom: 2px solid #ffffff; 
+  border-bottom: 2px solid #d8d508; 
   font-weight: 600; 
 }
