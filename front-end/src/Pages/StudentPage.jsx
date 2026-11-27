@@ -1,13 +1,76 @@
-import HeaderNav from      '../components/HeaderNav';
-import'../App.css';
+import { useState } from 'react';
+import HeaderNav from '../components/HeaderNav';
+import LiftStatusCard from '../components/LiftStatusCard';
+import '../App.css';
+
+
+const SAMPLE_LIFT_STATES = {
+  available: {
+    liftLocation: 'Howell Building main Lift',
+    liftName: 'HOWELL-LIFT-01',
+    status: 'Available',
+    lastUpdated: 'Today, 09:15 AM',
+    staffNote: 'Recoreded as working by building staff. No issues reported.',
+    routeGuidance: 'The main lift is fully operational and can be used to access all floors of the Howell Building.',
+    supportContact: 'Campus Security & Access Team',
+    supportnumber: '01895 266943',
+  },
+  unavailable: {
+    liftLocation: 'Howell Building main Lift',
+    liftName: 'HOWELL-LIFT-01',
+    status: 'Unavailable',
+    lastUpdated: 'Yesterday, 10:40 AM',
+    staffNote: 'Out of service for scheduled engineer maintenance.',
+    routeGuidance: 'Use the step-free link bridge via the Lecture Centre (Level 1) to access Howell Building upper floors.', //need to comfirm the alternative route
+    supportContact: 'Campus Security & Access Team',
+    supportnumber: '01895 266943',
+  },
+  unknown: {
+    liftLocation: 'Howell Building main Lift',
+    liftName: 'HOWELL-LIFT-01',
+    status: null, // Intentionally missing to test safe fallback to "Unknown"
+    lastUpdated: null,
+    staffNote: '',
+    routeGuidance: '', // Intentionally empty to test fallback message
+    supportContact: 'Campus Security & Access Team',
+    supportnumber: '01895 266943',
+  },
+};
+
 
 function StudentPage() {
+  const [selectedDemoState, setSelectedDemoState] = useState('available');
+  const liftState = SAMPLE_LIFT_STATES[selectedDemoState];
+  
   return (
     <div className="app-container">
-      <HeaderNav title="Campus Accessibility System" pilotName="Howell Building Pilot" />
+      
+      <div  className="demo-state-selector">
+        <span>Select Lift State for Demo:</span>
+        <button onClick={() => setSelectedDemoState('available')}>Show Available</button>
+        <button onClick={() => setSelectedDemoState('unavailable')}>Show Unavailable</button>
+        <button onClick={() => setSelectedDemoState('unknown')}>Show Unknown</button>
+      </div>
+      
+      <HeaderNav 
+      title="Campus Accessibility System" 
+      pilotName="Howell Building Pilot" 
+      />
+      
       <main className="main-content">
         <h1>Check the lift before you travel</h1>
         <p>Latest recorded status for the Howell Buildings.</p>
+      
+
+    <div className="lift-status-cards">
+          <LiftStatusCard
+            liftLocation={liftState.liftLocation}
+            liftName={liftState.liftName}
+            status={liftState.status}
+            lastUpdated={liftState.lastUpdated}
+            staffNote={liftState.staffNote}
+          />
+        </div>
       </main>
     </div>
   );

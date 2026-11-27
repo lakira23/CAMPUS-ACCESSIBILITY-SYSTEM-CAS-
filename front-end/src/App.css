@@ -1,3 +1,33 @@
+.demo-state-selector {
+  background-color: #240a61;
+  color: #ffffff;
+  padding: 10px 40px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+
+.demo-state-selector button {
+  background-color: #ffffff;
+  color: #240a61;
+  border: none;
+  padding: 5px 16px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.demo-state-selector button:hover {
+  background-color: #e0e0e0;
+}
+
+
+.demo-state-selector button:focus {
+  outline: 2px solid #1297cc;
+  outline-offset: 2px;
+}
+
 .header-nav { 
   background-color: #003366; 
   color: #ffffff; 
