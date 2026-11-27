@@ -1,12 +1,10 @@
-import HeaderNav from './components/HeaderNav';
+
 import './App.css';
+import StudentPage from './Pages/StudentPage.jsx';
 
 function App() {
   return (
-    <div className="app-container">
-      <HeaderNav title="Campus Accessibility System" pilotName="Howell Building Pilot" />
-    
-    </div>
+    <StudentPage />
   );
 }
 
