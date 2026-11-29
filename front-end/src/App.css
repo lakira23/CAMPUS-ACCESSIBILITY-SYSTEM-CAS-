@@ -89,4 +89,89 @@
 .main-content p {
   font-size: 1rem;
   color: #555;
+  margin-bottom: 5px;
+  margin-top: 5px;
 }
+
+.card.lift-status-card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card.lift-status-card h2 {
+  font-size: 1.25rem;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.card.lift-status-card p {
+  font-size: 0.875rem;
+  color: #656565;
+}
+
+.card.lift-status-card.available {
+  border-left: 20px solid #15803d;
+  color: #240a61;
+}
+
+.card.lift-status-card.unavailable {
+  border-left: 20px solid #b91c1c;
+  color: #240a61;
+}
+
+.card.lift-status-card.unknown {
+  border-left: 20px solid #facc15;
+  color: #240a61;
+}
+
+.card.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.card.status-badge.available {
+  background-color: #15803d;
+  color: #1c4419;
+}
+
+.card.status-badge.unavailable {
+  background-color: #b91c1c;
+  color: #ffffff;
+}
+
+.card.status-badge.unknown {
+  background-color: #facc15;
+  color: #240a61;
+}
+
+.lift-image-container {
+  width: 100%;
+  margin: 30px 0px; ;
+  max-width: 250px;
+  overflow: hidden;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.lift-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.staff-note {
+  font-size: 0.75rem;
+  color: #555;
+  margin-top: 10px;
+}
+
