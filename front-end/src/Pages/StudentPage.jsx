@@ -10,7 +10,7 @@ const SAMPLE_LIFT_STATES = {
     liftName: 'HOWELL-LIFT-01',
     status: 'Available',
     lastUpdated: 'Today, 09:15 AM',
-    staffNote: 'Recoreded as working by building staff. No issues reported.',
+    staffNote: 'Recorded as working by building staff. No issues reported.',
     routeGuidance: 'The main lift is fully operational and can be used to access all floors of the Howell Building.',
     supportContact: 'Campus Security & Access Team',
     supportnumber: '01895 266943',

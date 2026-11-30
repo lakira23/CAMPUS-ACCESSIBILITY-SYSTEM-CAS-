@@ -9,6 +9,22 @@ export default function LiftStatusCard({
   const safeStatus = status || 'Unknown';
   const statusBadge = safeStatus.toLowerCase();
   
+  const StatusIcon = {
+    available: {
+      link: 'https://cdn-icons-png.flaticon.com/128/14090/14090371.png',
+      title: 'success icons', 
+    },
+
+    unavailable: {
+      link: 'https://cdn-icons-png.flaticon.com/128/1828/1828843.png',
+      title: 'delete icons', 
+    },
+
+    unknown: {
+      link: 'https://cdn-icons-png.flaticon.com/128/471/471664.png',
+      title: 'question icons', 
+    },
+  }
 
   return (
     <section className={"card lift-status-card " + statusBadge}>
@@ -23,8 +39,21 @@ export default function LiftStatusCard({
         className="lift-image"
         />
         </div>
-      <span className= {"card status-badge " + statusBadge}>{safeStatus}</span>
+
+
+      <span className= {"card status-badge " + statusBadge}>
       
+      <img 
+          src={StatusIcon[statusBadge]?.link || StatusIcon.unknown.link}
+          alt={StatusIcon[statusBadge]?.title || StatusIcon.unknown.title}
+          className="status-icon"
+      />
+
+      {safeStatus}
+      
+      </span>
+      
+
       
       <p>
         <strong>Last updated:</strong> {lastUpdated || 'No recent timestamp recorded'}
