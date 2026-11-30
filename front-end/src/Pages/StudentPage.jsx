@@ -2,6 +2,7 @@ import { useState } from 'react';
 import HeaderNav from '../components/HeaderNav';
 import LiftStatusCard from '../components/LiftStatusCard';
 import '../App.css';
+import RouteGuidanceCard from '../components/RouteGuidanceCard';
 
 
 const SAMPLE_LIFT_STATES = {
@@ -41,35 +42,38 @@ const SAMPLE_LIFT_STATES = {
 function StudentPage() {
   const [selectedDemoState, setSelectedDemoState] = useState('available');
   const liftState = SAMPLE_LIFT_STATES[selectedDemoState];
-  
+
   return (
     <div className="app-container">
-      
-      <div  className="demo-state-selector">
+      <div className="demo-state-selector">
         <span>Select Lift State for Demo:</span>
         <button onClick={() => setSelectedDemoState('available')}>Show Available</button>
         <button onClick={() => setSelectedDemoState('unavailable')}>Show Unavailable</button>
         <button onClick={() => setSelectedDemoState('unknown')}>Show Unknown</button>
       </div>
-      
-      <HeaderNav 
-      title="Campus Accessibility System" 
-      pilotName="Howell Building Pilot" 
+
+      <HeaderNav
+        title="Campus Accessibility System"
+        pilotName="Howell Building Pilot"
       />
-      
+
       <main className="main-content">
         <h1>Check the lift before you travel</h1>
         <p>Latest recorded status for the Howell Buildings.</p>
-      
 
-    <div className="lift-status-cards">
-          <LiftStatusCard
-            liftLocation={liftState.liftLocation}
-            liftName={liftState.liftName}
-            status={liftState.status}
-            lastUpdated={liftState.lastUpdated}
-            staffNote={liftState.staffNote}
-          />
+        <div className="cards-container">
+            <LiftStatusCard
+              liftLocation={liftState.liftLocation}
+              liftName={liftState.liftName}
+              status={liftState.status}
+              lastUpdated={liftState.lastUpdated}
+              staffNote={liftState.staffNote}
+            />
+          
+            <RouteGuidanceCard
+              routeGuidance={liftState.routeGuidance || 'No alternative route guidance available at this time.'}
+            />
+          
         </div>
       </main>
     </div>
