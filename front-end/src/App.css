@@ -1,4 +1,6 @@
 
+
+
 .demo-state-selector {
   background-color: #240a61;
   color: #ffffff;
@@ -30,7 +32,7 @@
 }
 
 .header-nav { 
-  background-color: #003366; 
+  background-color: #003D8F; 
   color: #ffffff; 
   padding: 16px 60px; 
   display: flex; 
@@ -149,6 +151,7 @@
   display: block;
 }
 
+
 .label.status-badge-icon {
   display: inline-block;
   width: 10px;
@@ -207,14 +210,71 @@
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
+.card.route-guidance-card h2,
+.card.support-contact-card h2,
+.card.report-broken-lift-card h2 {
+  font-size: 1.15rem;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.support-team-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 14px;
+}
+
+.contact-call-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  
+  padding: 12px 16px;
+  background-color: #1D70B8;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.contact-call-button:hover {
+  background-color: #093c6e;
+}
+
+.phone-icon {
+  width: 18px;
+  height: 18px;
+  display: block;
+  filter: invert(1);
+}
+
+.contact-call-button:focus {
+  outline: 3px solid #1297cc;
+  outline-offset: 2px;
+}
+
+
+.card.support-contact-card, .card.report-broken-lift-card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
 .cards-container {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 0.8fr 1.2fr;
   gap: 24px;
   margin-top: 24px;
   align-items: stretch;          
 }
-.card.route-guidance-card, .card.lift-status-card {
-  width: 100%;
-  margin: 0;
-}
+
+
+

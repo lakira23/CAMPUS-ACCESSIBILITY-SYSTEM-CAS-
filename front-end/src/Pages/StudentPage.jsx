@@ -3,7 +3,9 @@ import HeaderNav from '../components/HeaderNav';
 import LiftStatusCard from '../components/LiftStatusCard';
 import '../App.css';
 import RouteGuidanceCard from '../components/RouteGuidanceCard';
-
+import SupportContactCard from '../components/SupportContactCard';
+import ReportBrokenLiftCard from '../components/ReportBrokenLiftCard';
+import Footer from '../components/Footer';
 
 const SAMPLE_LIFT_STATES = {
   available: {
@@ -71,17 +73,22 @@ function StudentPage() {
             />
           
             <div className="Right-hand-cards">
-            <RouteGuidanceCard
+              <RouteGuidanceCard
               routeGuidance={liftState.routeGuidance || 'No alternative route guidance available at this time.'}
-            />
-            </div>
+              />
 
+              <SupportContactCard 
+                contact={liftState.supportContact}
+                number={liftState.supportnumber}
+              />
 
-            
+              <ReportBrokenLiftCard
+              />
 
-          
+            </div>  
         </div>
       </main>
+        <Footer />
     </div>
   );
 }
