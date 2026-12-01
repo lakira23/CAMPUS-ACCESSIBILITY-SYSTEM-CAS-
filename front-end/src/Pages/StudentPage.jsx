@@ -24,17 +24,19 @@ const SAMPLE_LIFT_STATES = {
     status: 'Unavailable',
     lastUpdated: 'Yesterday, 10:40 AM',
     staffNote: 'Out of service for scheduled engineer maintenance.',
-    routeGuidance: 'Use the step-free link bridge via the Lecture Centre (Level 1) to access Howell Building upper floors.', //need to comfirm the alternative route
+    routeGuidance: [
+      'Please contact the Campus Security & Access Team for assistance with alternative access routes.'
+      ,'In case of emergency, please use the Evacuation chair near the stairs to descend'], //need to comfirm the alternative route
     supportContact: 'Campus Security & Access Team',
     supportnumber: '01895 266943',
   },
   unknown: {
     liftLocation: 'Howell Building main Lift',
     liftName: 'HOWELL-LIFT-01',
-    status: null, // Intentionally missing to test safe fallback to "Unknown"
+    status: null, // Left as  missing to test safe fallback to "Unknown"
     lastUpdated: null,
     staffNote: '',
-    routeGuidance: '', // Intentionally empty to test fallback message
+    routeGuidance: '', // Left empty to test fallback message
     supportContact: 'Campus Security & Access Team',
     supportnumber: '01895 266943',
   },
@@ -74,7 +76,7 @@ function StudentPage() {
           
             <div className="Right-hand-cards">
               <RouteGuidanceCard
-              routeGuidance={liftState.routeGuidance || 'No alternative route guidance available at this time.'}
+              routeGuidance={liftState.routeGuidance}
               />
 
               <SupportContactCard 

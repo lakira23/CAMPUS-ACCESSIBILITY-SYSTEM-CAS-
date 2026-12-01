@@ -1,5 +1,4 @@
-
-
+/*demo selector bit*/
 
 .demo-state-selector {
   background-color: #240a61;
@@ -9,7 +8,6 @@
   gap: 10px;
   justify-content: center;
 }
-
 
 .demo-state-selector button {
   background-color: #ffffff;
@@ -30,6 +28,8 @@
   outline: 2px solid #1297cc;
   outline-offset: 2px;
 }
+
+/* header styles and colouring */
 
 .header-nav { 
   background-color: #003D8F; 
@@ -65,6 +65,8 @@
   gap: 46px; 
 } 
 
+/* the links to other pages and student one */
+
 .nav-link { 
   color: #ffffff; 
   text-decoration: none; 
@@ -78,11 +80,11 @@
   font-weight: 600; 
 }
 
+/* main content for the page */
 
 .main-content {
   padding: 40px 60px;
 }
-
 
 .main-content h1 {
   font-size: 2rem;
@@ -96,12 +98,14 @@
   margin-top: 5px;
 }
 
+/*lift status card*/
+
 .card.lift-status-card {
   background-color: #ffffff;
   border: 1px solid #ddd;
   border-radius: 8px;
   padding: 20px;
-  margin-top: 40px;
+  margin-top: 0px;
   margin-bottom: 20px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
@@ -132,6 +136,7 @@
   color: #240a61;
 }
 
+/*the status badge*/
 
 .card.status-badge {
   display: inline-flex;
@@ -177,6 +182,7 @@
   color: #713f12;
 }
 
+
 .lift-image-container {
   width: 100%;
   margin: 30px 0px; ;
@@ -193,6 +199,7 @@
   object-fit: cover;
 }
 
+
 .staff-note {
   font-size: 0.75rem;
   color: #555;
@@ -200,12 +207,14 @@
 }
 
 
+/* route guidance card */
+
 .card.route-guidance-card {
   background-color: #ffffff;
   border: 1px solid #ddd;
   border-radius: 8px;
   padding: 20px;
-  margin-top: 40px;
+  margin-top: 0px;
   margin-bottom: 20px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
@@ -217,6 +226,22 @@
   color: #111827;
   margin-bottom: 8px;
 }
+
+
+.card.route-guidance-card ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-top: 10px;
+  font-size: 0.875rem;
+  color: #4b5563;
+}
+.card.route-guidance-card p {
+  font-size: 0.875rem;
+  color: #4b5563;
+  padding: 0px;
+}
+
+/* support contact card with the number and the team name */
 
 .support-team-name {
   font-size: 0.95rem;
@@ -266,7 +291,6 @@
   margin-bottom: 20px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
-
 
 .cards-container {
   display: grid;
