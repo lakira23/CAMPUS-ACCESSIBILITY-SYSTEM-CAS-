@@ -70,9 +70,15 @@ function StudentPage() {
               staffNote={liftState.staffNote}
             />
           
+            <div className="Right-hand-cards">
             <RouteGuidanceCard
               routeGuidance={liftState.routeGuidance || 'No alternative route guidance available at this time.'}
             />
+            </div>
+
+
+            
+
           
         </div>
       </main>
