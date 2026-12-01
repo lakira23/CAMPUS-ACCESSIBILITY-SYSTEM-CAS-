@@ -5,9 +5,11 @@ export default function LiftStatusCard({
   status,
   lastUpdated,
   staffNote,
+  isFlagged
+
 }) {
-  const safeStatus = status || 'Unknown';
-  const statusBadge = safeStatus.toLowerCase();
+    const safeStatus = status || 'Unknown';
+    const statusBadge = safeStatus.toLowerCase();
 
   const StatusIcon = {
     available: {
@@ -28,6 +30,7 @@ export default function LiftStatusCard({
 
   return (
     <section className={"card lift-status-card " + statusBadge}>
+
       <h2>{liftLocation}</h2>
 
       <p className="lift-id">{liftName}</p>
@@ -47,12 +50,11 @@ export default function LiftStatusCard({
           src={StatusIcon[statusBadge]?.link || StatusIcon.unknown.link}
           alt={StatusIcon[statusBadge]?.title || StatusIcon.unknown.title}
           className="status-icon"
-        />
+        /> 
 
         {safeStatus}
 
       </span>
-
 
 
       <p>
@@ -60,6 +62,12 @@ export default function LiftStatusCard({
       </p>
 
       <p className="staff-note">{staffNote}</p>
+
+      {isFlagged && (
+      <div className="card flagged-badge">
+          Lift flagged as broken. Exercise caution and report any issues to staff.
+        </div>
+      )}
     </section>
   );
 }

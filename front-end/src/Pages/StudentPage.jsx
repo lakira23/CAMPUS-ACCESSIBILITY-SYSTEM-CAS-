@@ -6,6 +6,7 @@ import RouteGuidanceCard from '../components/RouteGuidanceCard';
 import SupportContactCard from '../components/SupportContactCard';
 import ReportBrokenLiftCard from '../components/ReportBrokenLiftCard';
 import Footer from '../components/Footer';
+import ReportOutageModal from '../components/ReportOutageModal';
 
 const SAMPLE_LIFT_STATES = {
   available: {
@@ -43,10 +44,14 @@ const SAMPLE_LIFT_STATES = {
 };
 
 
+
 function StudentPage() {
   const [selectedDemoState, setSelectedDemoState] = useState('available');
   const liftState = SAMPLE_LIFT_STATES[selectedDemoState];
 
+  const [isLiftFlagged, setIsLiftFlagged] = useState(false);
+  const [isReportModalOpen, setIsReportModalOpen] = useState(false);
+  
   return (
     <div className="app-container">
       <div className="demo-state-selector">
@@ -54,6 +59,7 @@ function StudentPage() {
         <button onClick={() => setSelectedDemoState('available')}>Show Available</button>
         <button onClick={() => setSelectedDemoState('unavailable')}>Show Unavailable</button>
         <button onClick={() => setSelectedDemoState('unknown')}>Show Unknown</button>
+      
       </div>
 
       <HeaderNav
@@ -72,6 +78,7 @@ function StudentPage() {
               status={liftState.status}
               lastUpdated={liftState.lastUpdated}
               staffNote={liftState.staffNote}
+              isFlagged={isLiftFlagged}
             />
           
             <div className="Right-hand-cards">
@@ -82,15 +89,30 @@ function StudentPage() {
               <SupportContactCard 
                 contact={liftState.supportContact}
                 number={liftState.supportnumber}
+                status={liftState.status}
               />
 
               <ReportBrokenLiftCard
+                OnOpenModal={() => setIsReportModalOpen(true)}
+                isFlagged={isLiftFlagged}
               />
 
             </div>  
         </div>
       </main>
-        <Footer />
+
+      <ReportOutageModal
+        isOpenModal={isReportModalOpen}
+        location={liftState.liftLocation}
+        liftName={liftState.liftName}       
+        OnSubmit={() => {
+          setIsLiftFlagged(true);
+          setIsReportModalOpen(false);
+        }}
+        OnCancel={() => setIsReportModalOpen(false)}
+      />
+      
+      <Footer />
     </div>
   );
 }

@@ -150,6 +150,21 @@
   width: flex;
 }
 
+.card.flagged-badge, .modal-flagged-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  gap: 0px;
+  border-radius: 0px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-top: 5px;
+  width: flex;
+  background-color: #f87171; 
+  color: #ffffff; 
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1); 
+}
+
 .status-icon {
   width: 16px;
   height: 16px;
@@ -243,11 +258,28 @@
 
 /* support contact card with the number and the team name */
 
+.card.support-contact-card, .card.report-broken-lift-card {
+  background-color: #F3F2F1;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card.support-contact-card h3{
+  font-size: 1.15rem;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
 .support-team-name {
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 100;
   color: #374151;
   margin-bottom: 14px;
+  margin-top: 10px;
 }
 
 .contact-call-button {
@@ -255,7 +287,8 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
-  
+  margin-top: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   padding: 12px 16px;
   background-color: #1D70B8;
   color: #ffffff;
@@ -263,6 +296,15 @@
   font-size: 1rem;
   font-weight: 600;
   border-radius: 6px;
+}
+
+
+.contact-call-button.unavailable {
+  background-color: #17bfce;
+}
+
+.contact-call-button.unknown {
+  background-color: #17bfce;
 }
 
 .contact-call-button:hover {
@@ -282,16 +324,6 @@
 }
 
 
-.card.support-contact-card, .card.report-broken-lift-card {
-  background-color: #ffffff;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  padding: 20px;
-  margin-top: 20px;
-  margin-bottom: 20px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-}
-
 .cards-container {
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
@@ -300,5 +332,127 @@
   align-items: stretch;          
 }
 
+/* Report Broken Lift Card and reporting */
 
+.report-broken-lift-button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  background-color: #ffffff;
+  color: #1D70B8;
+  border: 1.5px solid #1D70B8;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
 
+.report-broken-lift-button:hover:not(:disabled) {
+  background-color: #eff6ff;
+}
+
+.report-broken-lift-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Modal styles for when a lift is said to be broken */
+
+.modal-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.modal-content h2 {
+  font-size: 1.4rem;
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.modal-text {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 18px;
+}
+
+.modal-lift-info {
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.modal-lift-id {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.modal-warning-box {
+  background-color: #fef9c3;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal-warning-box p {
+  font-size: 0.9rem;
+  color: #713f12;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.modal-submit-button,
+.modal-cancel-button {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modal-submit-button {
+  background-color: #1D70B8;
+  color: #ffffff;
+  border: none;
+}
+
+.modal-submit-button:hover {
+  background-color: #155893;
+}
+
+.modal-cancel-button {
+  background-color: #ffffff;
+  color: #1D70B8;
+  border: 1.5px solid #1D70B8;
+}
+
+.modal-cancel-button:hover {
+  background-color: #f3f4f6;
+}
