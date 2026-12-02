@@ -88,7 +88,7 @@ export default function LiftStatusCard({
         onClick=
         {handleTryAgain}>
         {isRetrying ? 'Loading...' 
-        : 'Try Again>'}
+        : 'Try Again?'}
       </button>
       )}
     </section>
