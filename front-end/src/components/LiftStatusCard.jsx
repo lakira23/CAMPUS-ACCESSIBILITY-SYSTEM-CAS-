@@ -1,3 +1,4 @@
+import { useState } from 'react';
 
 export default function LiftStatusCard({
   liftLocation,
@@ -10,6 +11,15 @@ export default function LiftStatusCard({
 }) {
     const safeStatus = status || 'Unknown';
     const statusBadge = safeStatus.toLowerCase();
+
+    const [isRetrying, setIsRetrying] = useState(false);
+
+    const handleTryAgain = () => {
+    setIsRetrying(true);
+    setTimeout(() => {
+      setIsRetrying(false);
+    }, 10000);
+  };
 
   const StatusIcon = {
     available: {
@@ -67,6 +77,19 @@ export default function LiftStatusCard({
       <div className="card flagged-badge">
           Lift flagged as broken. Exercise caution and report any issues to staff.
         </div>
+      )}
+
+      {statusBadge === 'unknown' && (
+        
+       <button
+        type="button"
+        className="try-again-button"
+        disabled={isFlagged}
+        onClick=
+        {handleTryAgain}>
+        {isRetrying ? 'Loading...' 
+        : 'Try Again>'}
+      </button>
       )}
     </section>
   );

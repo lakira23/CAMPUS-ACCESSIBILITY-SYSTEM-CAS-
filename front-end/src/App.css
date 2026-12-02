@@ -222,6 +222,25 @@
 }
 
 
+.try-again-button {
+  margin-top: 10px;
+  padding: 10px 16px;
+  margin-bottom: 5px;
+  background-color: #ca8a04;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.try-again-button:hover {
+  background-color: #b45309;
+}
+
+
+
 /* route guidance card */
 
 .card.route-guidance-card {
@@ -486,3 +505,4 @@
   line-height: 1.5;
   color: #6b90c4;
 }
+
