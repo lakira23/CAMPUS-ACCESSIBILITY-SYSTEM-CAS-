@@ -470,3 +470,19 @@
 .modal-cancel-button:hover {
   background-color: #f3f4f6;
 }
+
+/* footer at the end*/
+
+.footer {
+  background-color: #003D8F;
+  color: #7b94b7;
+  padding: 20px 60px;
+  text-align: left;
+  font-size: 0.85rem;
+}
+
+.footer p1 {
+  margin: 0;
+  line-height: 1.5;
+  color: #6b90c4;
+}
