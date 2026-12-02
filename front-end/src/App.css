@@ -5,8 +5,22 @@
   color: #ffffff;
   padding: 10px 40px;
   display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.demo-state-group,.demo-view-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 10px;
-  justify-content: center;
+}
+
+.demo-view-group{
+  padding-left: 16px;
+  border-left: 1px solid rgba(255, 255, 255, 0.3);
 }
 
 .demo-state-selector button {
@@ -19,14 +33,39 @@
   border-radius: 4px;
 }
 
+.demo-state-selector button.active {
+  background-color: #1297cc;
+  color: #ffffff;
+}
+
+.demo-state-selector.toggle-view-button {
+  background-color: #1297cc;
+  color: #ffffff;
+}
+
+.demo-state-selector.toggle-view-button:hover {
+  background-color: #0e7aa6;
+}
+
 .demo-state-selector button:hover {
   background-color: #e0e0e0;
 }
 
-
 .demo-state-selector button:focus {
   outline: 2px solid #1297cc;
   outline-offset: 2px;
+}
+
+/* header styles and colouring */
+
+.header-nav {
+  background-color: #003D8F;
+  color: #ffffff;
+  padding: 16px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 /* header styles and colouring */
@@ -352,7 +391,7 @@
 }
 
 /* Report Broken Lift Card and reporting */
-.report-broken-lift-card p {
+.report-broken-lift-card ul {
   font-size: 1rem;
   color: #6d727e;
   margin-bottom: 8px;
@@ -494,15 +533,144 @@
 
 .footer {
   background-color: #003D8F;
-  color: #7b94b7;
   padding: 20px 60px;
   text-align: left;
   font-size: 0.85rem;
 }
 
-.footer p1 {
+.footer p {
   margin: 0;
   line-height: 1.5;
   color: #6b90c4;
 }
 
+
+/* Mobile Screens styles and switching*/
+
+/*main container for the app when switched fot the mobile view*/
+
+.app-container.mobile-view {
+  max-width: 390px;
+  margin: 0 auto;
+  border-left: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+.app-container.mobile-view .demo-state-selector {
+  flex-direction: column;
+  align-items: stretch;
+  padding: 14px 16px;
+  gap: 12px;
+}
+
+.app-container.mobile-view .demo-state-group {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+}
+
+.app-container.mobile-view .demo-state-group span {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.app-container.mobile-view .demo-state-group button {
+  width: 100%;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+.app-container.mobile-view .demo-view-group {
+  width: 100%;
+  padding-left: 0;
+  padding-top: 10px;
+  border-left: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.app-container.mobile-view .demo-view-group .toggle-view-button {
+  width: 100%;
+  padding: 9px 12px;
+}
+.app-container.mobile-view .header-nav {
+  padding: 16px 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.app-container.mobile-view .header-links {
+  gap: 20px;
+}
+
+.app-container.mobile-view .main-content {
+  padding: 24px 20px;
+}
+
+.app-container.mobile-view .cards-container {
+  grid-template-columns: 1fr;
+}
+
+.app-container.mobile-view .footer {
+  padding: 20px;
+}
+
+.app-container.mobile-view .modal-background {
+  max-width: 390px;
+  margin: 0 auto;
+  align-items: flex-end;
+  padding: 0;
+}
+
+.app-container.mobile-view .modal-content {
+  max-width: 100%;
+  border-radius: 16px 16px 0 0;
+  padding: 22px 18px 24px;
+}
+
+.app-container.mobile-view .modal-content h2 {
+  font-size: 1.2rem;
+}
+
+.app-container.mobile-view .modal-text {
+  font-size: 0.9rem;
+}
+
+.app-container.mobile-view .modal-buttons {
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .demo-state-selector {
+    padding: 12px 20px;
+  }
+
+  .demo-view-group {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .header-nav {
+    padding: 16px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .main-content {
+    padding: 24px 20px;
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    padding: 20px;
+  }
+  
+}

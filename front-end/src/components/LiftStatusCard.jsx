@@ -80,11 +80,9 @@ export default function LiftStatusCard({
       )}
 
       {statusBadge === 'unknown' && (
-        
        <button
         type="button"
         className="try-again-button"
-        disabled={isFlagged}
         onClick=
         {handleTryAgain}>
         {isRetrying ? 'Loading...' 
