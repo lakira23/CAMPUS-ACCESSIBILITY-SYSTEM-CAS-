@@ -333,6 +333,12 @@
 }
 
 /* Report Broken Lift Card and reporting */
+.report-broken-lift-card p {
+  font-size: 1rem;
+  color: #6d727e;
+  margin-bottom: 8px;
+  padding-left: 20px;
+}
 
 .report-broken-lift-button {
   margin-top: 12px;
@@ -417,9 +423,17 @@
   gap: 8px;
 }
 
+.modal-warning-box strong {
+  font-size: 1rem;
+  color: #000000;
+  margin-bottom: 1px;
+}
 .modal-warning-box p {
   font-size: 0.9rem;
   color: #713f12;
+  padding-left: 18px;
+  margin-bottom: 0px;
+  margin-top: 1px;
 }
 
 .modal-buttons {

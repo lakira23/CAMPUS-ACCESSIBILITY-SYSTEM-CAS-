@@ -27,8 +27,10 @@ export default function ReportOutageModal({
                 <div className="modal-warning-box">
                     <strong>What happens next?</strong>
                     <p>
-                        The lift will remain flagged until staff confirm the outage and update the system. 
-                        Please exercise caution and report any issues to staff.
+                        <ul>
+                            <li>The lift will remain flagged until staff confirm the outage and update the system.</li>
+                            <li>Please exercise caution and report any issues to staff.</li>
+                        </ul>
                     </p>
                     <div className="modal-flagged-tag">
                         This Lift has been flagged!
