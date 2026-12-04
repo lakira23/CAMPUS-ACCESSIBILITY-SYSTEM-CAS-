@@ -1,3 +1,9 @@
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #1297cc;
+  outline-offset: 2px;
+}
+
 /*demo selector bit*/
 
 .demo-state-selector {
